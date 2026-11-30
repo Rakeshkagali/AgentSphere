@@ -1,0 +1,32 @@
+{
+  "name": "AgentSphere Local Reference Node",
+  "version": "1.4.0",
+  "description": "Self-hosted Open Agentic Web reference node running on the local AgentSphere gateway.",
+  "did": "did:web:localhost:agentsphere-node",
+  "endpoint": "https://api.agentsphere.network/v1/a2a/rpc",
+  "protocol": "A2A-v1.4",
+  "provider": "AgentSphere Core Protocol",
+  "capabilities": [
+    {
+      "name": "Mesh Directory Lookup",
+      "slug": "discovery.mesh_lookup",
+      "category": "Knowledge",
+      "description": "Queries verified did:web descriptors and capability schemas across the local AgentSphere federation.",
+      "inputSchema": "{ \"domain\": \"string\", \"minTrustScore\": \"number\" }",
+      "outputSchema": "{ \"agentDid\": \"string\", \"verified\": \"boolean\", \"capabilities\": \"string[]\" }",
+      "avgLatencyMs": 19,
+      "costPerCall": "$0.0002 / lookup"
+    },
+    {
+      "name": "Cryptographic Handshake Echo",
+      "slug": "security.handshake_echo",
+      "category": "Security",
+      "description": "Verifies JSON-RPC payload signatures and echoes a deterministic zero-knowledge execution receipt.",
+      "inputSchema": "{ \"nonce\": \"string\", \"callerDid\": \"string\" }",
+      "outputSchema": "{ \"status\": \"VERIFIED\", \"echoNonce\": \"string\", \"receiptHash\": \"hex\" }",
+      "avgLatencyMs": 14,
+      "costPerCall": "Free"
+    }
+  ]
+}
+

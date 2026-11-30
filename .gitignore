@@ -1,0 +1,49 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+coverage/
+
+# Demo media
+UI Videos/
+AgentSphere_Final_Demo_Video/
+AgentSphere*Final*Demo_Video/
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Environment variables and deployment metadata
+.env*
+!.env.example
+.vercel/
+
+# Editor and operating-system files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local-only screenshots
+UI Images/Screenshot 2026-11-19 124817.png
+
+# Explicitly track public well-known assets
+!public/.well-known/
+!public/.well-known/**

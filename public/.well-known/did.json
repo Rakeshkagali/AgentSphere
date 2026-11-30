@@ -1,0 +1,36 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:agentsphere.vercel.app",
+  "controller": "did:web:agentsphere.vercel.app",
+  "verificationMethod": [
+    {
+      "id": "did:web:agentsphere.vercel.app#key-1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:agentsphere.vercel.app",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+        "y": "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+        "ext": true
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:agentsphere.vercel.app#key-1"
+  ],
+  "assertionMethod": [
+    "did:web:agentsphere.vercel.app#key-1"
+  ],
+  "service": [
+    {
+      "id": "did:web:agentsphere.vercel.app#agent-manifest",
+      "type": "OpenAgenticWebManifest",
+      "serviceEndpoint": "/.well-known/agent.json"
+    }
+  ]
+}
+
